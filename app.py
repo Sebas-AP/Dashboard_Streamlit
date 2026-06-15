@@ -338,9 +338,6 @@ with st.sidebar:
     st.write(f"**Características químicas:** {data_pack['df'].shape[1] - 1}")
     st.write(f"**Variable Objetivo:** `quality` (Rango: 3 a 8)")
     
-    st.markdown("---")
-    st.markdown("### 📡 Tema de Telemetría")
-    st.info("Modo oscuro de alta tecnología habilitado. Incorpora iconos vectoriales minimalistas, paneles empotrados redondeados y resaltados visuales en color cian.")
 
 # ----------------------------------------------------
 # 5. Tab Layout
